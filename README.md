@@ -23,6 +23,7 @@ A collection of all the programs I practiced on Leetcode
 ## String
 |  |
 | ------- |
+| [0344-reverse-string](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0344-reverse-string) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/1832-check-if-the-sentence-is-pangram) |
 ## Simulation
 |  |
@@ -40,4 +41,8 @@ A collection of all the programs I practiced on Leetcode
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0217-contains-duplicate) |
+## Two Pointers
+|  |
+| ------- |
+| [0344-reverse-string](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0344-reverse-string) |
 <!---LeetCode Topics End-->
