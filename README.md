@@ -28,10 +28,12 @@ A collection of all the programs I practiced on Leetcode
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0258-add-digits) |
+| [3925-concatenate-array-with-reverse](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/3925-concatenate-array-with-reverse) |
 ## Array
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0217-contains-duplicate) |
+| [3925-concatenate-array-with-reverse](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/3925-concatenate-array-with-reverse) |
 ## Sorting
 |  |
 | ------- |
