@@ -24,6 +24,7 @@ A collection of all the programs I practiced on Leetcode
 ## String
 |  |
 | ------- |
+| [0125-valid-palindrome](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0344-reverse-string) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/1832-check-if-the-sentence-is-pangram) |
@@ -47,5 +48,6 @@ A collection of all the programs I practiced on Leetcode
 ## Two Pointers
 |  |
 | ------- |
+| [0125-valid-palindrome](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0344-reverse-string) |
 <!---LeetCode Topics End-->
