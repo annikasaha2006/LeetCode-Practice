@@ -9,6 +9,7 @@ A collection of all the programs I practiced on Leetcode
 | [0007-reverse-integer](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0009-palindrome-number) |
 | [0258-add-digits](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0258-add-digits) |
+| [0268-missing-number](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0268-missing-number) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/3658-gcd-of-odd-and-even-sums) |
 ## Number Theory
 |  |
@@ -20,6 +21,7 @@ A collection of all the programs I practiced on Leetcode
 | ------- |
 | [0217-contains-duplicate](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0268-missing-number) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/1832-check-if-the-sentence-is-pangram) |
 ## String
 |  |
@@ -39,6 +41,7 @@ A collection of all the programs I practiced on Leetcode
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0217-contains-duplicate](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0485-max-consecutive-ones) |
 | [1929-concatenation-of-array](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/1929-concatenation-of-array) |
@@ -48,6 +51,7 @@ A collection of all the programs I practiced on Leetcode
 | ------- |
 | [0217-contains-duplicate](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0268-missing-number) |
 ## Two Pointers
 |  |
 | ------- |
@@ -55,4 +59,12 @@ A collection of all the programs I practiced on Leetcode
 | [0125-valid-palindrome](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0125-valid-palindrome) |
 | [0283-move-zeroes](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0344-reverse-string) |
+## Binary Search
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0268-missing-number) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
