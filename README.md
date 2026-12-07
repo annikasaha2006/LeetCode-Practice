@@ -37,6 +37,7 @@ A collection of all the programs I practiced on Leetcode
 ## Array
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0217-contains-duplicate](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0485-max-consecutive-ones) |
@@ -50,6 +51,7 @@ A collection of all the programs I practiced on Leetcode
 ## Two Pointers
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0125-valid-palindrome](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0125-valid-palindrome) |
 | [0283-move-zeroes](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0344-reverse-string) |
