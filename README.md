@@ -42,6 +42,7 @@ A collection of all the programs I practiced on Leetcode
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0027-remove-element](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0027-remove-element) |
 | [0169-majority-element](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0268-missing-number) |
@@ -61,6 +62,7 @@ A collection of all the programs I practiced on Leetcode
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0027-remove-element](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0027-remove-element) |
 | [0125-valid-palindrome](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0125-valid-palindrome) |
 | [0283-move-zeroes](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0344-reverse-string) |
