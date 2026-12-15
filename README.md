@@ -99,4 +99,8 @@ A collection of all the programs I practiced on Leetcode
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0075-sort-colors) |
+## Linked List
+|  |
+| ------- |
+| [0237-delete-node-in-a-linked-list](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0237-delete-node-in-a-linked-list) |
 <!---LeetCode Topics End-->
