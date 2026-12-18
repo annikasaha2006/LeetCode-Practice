@@ -45,6 +45,7 @@ A collection of all the programs I practiced on Leetcode
 | [0026-remove-duplicates-from-sorted-array](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0027-remove-element) |
 | [0075-sort-colors](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0075-sort-colors) |
+| [0136-single-number](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0268-missing-number) |
@@ -78,6 +79,7 @@ A collection of all the programs I practiced on Leetcode
 ## Bit Manipulation
 |  |
 | ------- |
+| [0136-single-number](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0136-single-number) |
 | [0268-missing-number](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0268-missing-number) |
 ## Divide and Conquer
 |  |
