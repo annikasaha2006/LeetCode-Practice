@@ -71,6 +71,7 @@ A collection of all the programs I practiced on Leetcode
 | [0125-valid-palindrome](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0125-valid-palindrome) |
 | [0283-move-zeroes](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0344-reverse-string) |
+| [2095-delete-the-middle-node-of-a-linked-list](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Binary Search
 |  |
@@ -107,6 +108,7 @@ A collection of all the programs I practiced on Leetcode
 | [0206-reverse-linked-list](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0206-reverse-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0237-delete-node-in-a-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0328-odd-even-linked-list) |
+| [2095-delete-the-middle-node-of-a-linked-list](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 ## Recursion
 |  |
 | ------- |
