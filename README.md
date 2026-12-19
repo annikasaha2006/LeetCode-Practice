@@ -19,6 +19,7 @@ A collection of all the programs I practiced on Leetcode
 ## Hash Table
 |  |
 | ------- |
+| [0141-linked-list-cycle](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0141-linked-list-cycle) |
 | [0169-majority-element](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0242-valid-anagram) |
@@ -69,6 +70,7 @@ A collection of all the programs I practiced on Leetcode
 | [0027-remove-element](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0027-remove-element) |
 | [0075-sort-colors](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0075-sort-colors) |
 | [0125-valid-palindrome](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0125-valid-palindrome) |
+| [0141-linked-list-cycle](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0141-linked-list-cycle) |
 | [0283-move-zeroes](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0344-reverse-string) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
@@ -105,6 +107,7 @@ A collection of all the programs I practiced on Leetcode
 ## Linked List
 |  |
 | ------- |
+| [0141-linked-list-cycle](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0141-linked-list-cycle) |
 | [0206-reverse-linked-list](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0206-reverse-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0237-delete-node-in-a-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0328-odd-even-linked-list) |
@@ -113,4 +116,8 @@ A collection of all the programs I practiced on Leetcode
 |  |
 | ------- |
 | [0206-reverse-linked-list](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0206-reverse-linked-list) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0141-linked-list-cycle](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0141-linked-list-cycle) |
 <!---LeetCode Topics End-->
