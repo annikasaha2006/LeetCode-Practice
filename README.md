@@ -106,6 +106,7 @@ A collection of all the programs I practiced on Leetcode
 | ------- |
 | [0206-reverse-linked-list](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0206-reverse-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0237-delete-node-in-a-linked-list) |
+| [0328-odd-even-linked-list](https://github.com/annikasaha2006/LeetCode-Practice/tree/master/0328-odd-even-linked-list) |
 ## Recursion
 |  |
 | ------- |
